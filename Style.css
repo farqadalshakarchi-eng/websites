@@ -1,0 +1,134 @@
+body{
+    margin: 5px;
+    font-family: 'Segoe UI';
+    background: linear-gradient(90deg,#330101,#960707);
+    color: rgb(5, 5, 5);
+    overflow-x: hidden;
+}
+
+.about{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+ img{
+    display: block;
+    width: 100px;
+  }
+
+ p{
+    font-size: 50px;
+    color: white;
+    margin: 0px;
+  }
+}
+
+.button{
+    margin-top: 30px;
+    padding: 12px 25px;
+    border-radius: 12px;
+    background: linear-gradient(90deg,#330101,#960707);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: scale(1.1);
+}
+
+.btn label{
+    color: white;
+}
+
+.pcard{
+    border: 2px solid white;
+    padding: 20px;
+    border-radius: 10px;
+    background: linear-gradient(90deg,#330101,#960707);
+    width: 240px;
+    height: 420px;
+    transition: 0.3s;
+    .group1{
+        display: flex;
+        font-size: 10px;
+        color: white;
+        align-items: center;
+        margin-right: 20px;
+    }
+    img{
+        display: block;
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+    .incardh1{
+        color: white;
+        width: 1%;
+        align-items: center;
+    }
+    h3{
+        color: white;
+        font-size: 20px;
+        margin-bottom: 5px;
+    }
+    .top1{
+        color: white;
+    }
+}
+.pcard:hover{
+    background: linear-gradient(90deg,#960707,#330101);
+}
+.toppa{
+    font-size: xx-large;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+.news{
+    background: linear-gradient(90deg,#330101,#960707);
+    transition: 0.3m;
+}
+.textup{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.updates{
+    color: white;
+}
+
+.lupdates{
+    color: white;
+}
+.cwu{
+    display: flex;
+    margin-top: 30px;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+.discord {
+    padding: 12px 25px;
+    border-radius: 12px;
+    background: linear-gradient(90deg,#330101,#960707);
+    color: white;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.discord:hover {
+    transform: scale(1.1);
+}
+.dislabel{
+    color: white;
+    display: flex;
+    font-weight: bold;
+}
